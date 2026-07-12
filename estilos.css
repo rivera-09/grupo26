@@ -1,0 +1,284 @@
+/*=========================
+    IMPORTAR FUENTE
+==========================*/
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #050816;
+    color: #fff;
+    overflow-x: hidden;
+}
+
+/*=========================
+          FONDO
+==========================*/
+body::before, body::after {
+    content: "";
+    position: fixed;
+    filter: blur(220px);
+    z-index: -2;
+}
+
+body::before {
+    width: 600px;
+    height: 600px;
+    background: #0d6efd;
+    opacity: .18;
+    top: -250px;
+    left: -150px;
+}
+
+body::after {
+    width: 550px;
+    height: 550px;
+    background: #ff003c;
+    opacity: .15;
+    right: -200px;
+    bottom: -150px;
+}
+
+/*=========================
+          NAVBAR
+==========================*/
+.navbar {
+    background: rgba(10, 10, 20, .45);
+    backdrop-filter: blur(15px);
+    border-bottom: 1px solid rgba(255, 255, 255, .08);
+    padding: 18px 0;
+    transition: .4s;
+}
+
+.navbar-brand {
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+}
+
+.logo-icon {
+    width: 65px;
+    height: 65px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #ff003c, #0d6efd);
+    color: white;
+    font-size: 28px;
+    box-shadow: 0 0 20px rgba(13, 110, 253, .6), 0 0 40px rgba(255, 0, 60, .4);
+}
+
+.logo-text {
+    display: flex;
+    flex-direction: column;
+    margin-left: 15px;
+}
+
+.logo-title {
+    font-size: 28px;
+    font-weight: 800;
+    color: white;
+    letter-spacing: 4px;
+}
+
+.logo-subtitle {
+    color: #8fd3ff;
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+.nav-link {
+    color: white !important;
+    margin-left: 18px;
+    font-weight: 500;
+    transition: .4s;
+}
+
+.nav-link:hover {
+    color: #00d9ff !important;
+}
+
+/*=========================
+           HERO
+==========================*/
+.hero {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    padding-top: 120px;
+}
+
+.empresa {
+    color: #00d9ff;
+    font-weight: 600;
+    letter-spacing: 5px;
+    font-size: 15px;
+}
+
+.hero h1 {
+    font-size: 72px;
+    font-weight: 800;
+    line-height: 1.1;
+    margin: 15px 0;
+}
+
+.hero h1 span {
+    color: #ff003c;
+}
+
+.hero p {
+    font-size: 18px;
+    color: #c8c8c8;
+    line-height: 1.8;
+    margin-top: 20px;
+}
+
+/*=========================
+         BOTONES
+==========================*/
+.boton1, .boton2 {
+    padding: 14px 35px;
+    border-radius: 40px;
+    font-weight: 600;
+    transition: .4s;
+}
+
+.boton1 {
+    margin-right: 15px;
+    box-shadow: 0 0 25px rgba(255, 0, 60, .4);
+}
+
+.boton1:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 0 35px rgba(255, 0, 60, .8);
+}
+
+.boton2:hover {
+    background: #00d9ff;
+    color: #000;
+    transform: translateY(-5px);
+}
+
+/*=========================
+         FEATURES
+==========================*/
+.feature {
+    margin-top: 25px;
+    background: rgba(255, 255, 255, .05);
+    border: 1px solid rgba(255, 255, 255, .08);
+    border-radius: 18px;
+    padding: 20px;
+    text-align: center;
+    transition: .4s;
+}
+
+.feature:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 0 25px rgba(13, 110, 253, .5);
+}
+
+.feature i {
+    color: #00d9ff;
+    font-size: 35px;
+    margin-bottom: 10px;
+}
+
+.feature h6 {
+    font-size: 18px;
+    margin-top: 10px;
+}
+
+.feature small {
+    color: #c7c7c7;
+}
+
+/*=========================
+       IMAGEN PRINCIPAL
+==========================*/
+.hero-img {
+    width: 100%;
+    max-width: 650px;
+    animation: flotar 4s ease-in-out infinite;
+    filter: drop-shadow(0 0 40px rgba(13, 110, 253, .6));
+}
+
+@keyframes flotar {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-18px); }
+}
+
+/*=========================
+         TITULOS
+==========================*/
+.titulo {
+    font-size: 45px;
+    font-weight: 700;
+    color: white;
+    margin-bottom: 15px;
+}
+
+.titulo::after {
+    content: "";
+    display: block;
+    width: 120px;
+    height: 4px;
+    background: #ff003c;
+    margin: 15px auto;
+    border-radius: 10px;
+}
+
+/*=========================
+          EQUIPO
+==========================*/
+.equipo {
+    padding: 100px 0;
+}
+
+.card-team {
+    background: rgba(255, 255, 255, .05);
+    border: 1px solid rgba(255, 255, 255, .08);
+    border-radius: 20px;
+    padding: 30px;
+    text-align: center;
+    transition: .4s;
+    backdrop-filter: blur(15px);
+}
+
+.card-team:hover {
+    transform: translateY(-12px);
+    box-shadow: 0 0 25px rgba(13, 110, 253, .5), 0 0 50px rgba(255, 0, 60, .25);
+}
+
+.card-team img {
+    width: 160px;
+    height: 160px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 4px solid #00d9ff;
+    box-shadow: 0 0 15px #00d9ff, 0 0 30px rgba(13, 110, 253, .7), 0 0 50px rgba(255, 0, 60, .4);
+    transition: .5s;
+    margin-bottom: 20px;
+}
+
+.card-team img:hover {
+    transform: scale(1.08);
+    border-color: #ff003c;
+    box-shadow: 0 0 20px #ff003c, 0 0 45px rgba(255, 0, 60, .8), 0 0 70px rgba(13, 110, 253, .7);
+}
+
+.card-team h4 {
+    color: #fff;
+    font-weight: 700;
+}
+
+.card-team span {
+    color: #00d9ff;
+}
